@@ -1,0 +1,20 @@
+rules_version = '2';
+
+// Practice rules for Little Oven Cafe.
+// Paste this file into Firebase Console > Firestore Database > Rules, then Publish.
+// These rules are open so the cafe website can read the menu and save orders.
+// Tighten them before a real public website.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /menu/{itemId} {
+      allow read: if true;
+      allow write: if true;
+    }
+
+    match /orders/{orderId} {
+      allow read: if true;
+      allow write: if true;
+    }
+  }
+}
