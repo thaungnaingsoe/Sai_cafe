@@ -1,4 +1,5 @@
 import { Minus, Plus, Trash2 } from 'lucide-react'
+import { assetUrl } from '../utils/assetUrl'
 import { formatKs } from '../utils/currency'
 
 export default function CartItem({ item, image, maxQuantity, onIncrease, onDecrease, onRemove }) {
@@ -10,7 +11,7 @@ export default function CartItem({ item, image, maxQuantity, onIncrease, onDecre
       <div className="flex items-start justify-between gap-3">
         <div className="flex min-w-0 items-center gap-3">
           <img
-            src={image}
+            src={assetUrl(image)}
             alt=""
             className="h-14 w-14 shrink-0 rounded-xl object-cover"
           />

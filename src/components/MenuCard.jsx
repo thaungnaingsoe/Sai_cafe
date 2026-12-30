@@ -1,4 +1,5 @@
 import { Plus } from 'lucide-react'
+import { assetUrl } from '../utils/assetUrl'
 import { formatKs } from '../utils/currency'
 
 export default function MenuCard({ item, cartQuantity, highlighted, onAdd }) {
@@ -14,7 +15,7 @@ export default function MenuCard({ item, cartQuantity, highlighted, onAdd }) {
       }`}
     >
       <div className="relative h-40 bg-[#f3e6d8]">
-        <img src={item.image} alt={item.name} className="h-full w-full object-cover" />
+        <img src={assetUrl(item.image)} alt={item.name} className="h-full w-full object-cover" />
         <span className="absolute left-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold capitalize text-primary">
           {item.category}
         </span>
